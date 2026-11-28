@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F7ECF0"/>
+  <rect x="26" y="26" width="548" height="748" rx="18" fill="#FFFDF9" stroke="#D9BEC7" stroke-width="2"/>
+  <circle cx="485" cy="145" r="88" fill="#F7ECF0" opacity="0.75"/>
+  <circle cx="120" cy="560" r="70" fill="#F7ECF0" opacity="0.6"/>
+  <text x="58" y="82" font-family="Georgia, serif" font-size="19" letter-spacing="3" fill="#965265">ATELIERLOOK · LK07</text>
+  <text x="542" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#7F6038">CÔNG SỞ</text>
+  <line x1="58" y1="102" x2="542" y2="102" stroke="#D9BEC7" stroke-width="1.5"/>
+  <path d="M300 142 C300 124, 326 124, 318 142 C314 150, 300 156, 300 166 L218 192 L382 192 Z" fill="none" stroke="#965265" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 202 L152 285 L192 314 L220 262 L220 440 L380 440 L380 262 L408 314 L448 285 L386 202 L338 202 L300 242 L262 202 Z" fill="#965265"/>
+  <polygon points="300,252 256,232 256,272" fill="#D9BEC7"/>
+  <polygon points="300,252 344,232 344,272" fill="#D9BEC7"/>
+  <path d="M292 258 L276 340 M308 258 L324 340" stroke="#D9BEC7" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="300" cy="252" r="10" fill="#FFFFFF"/>
+  <path d="M225 452 L375 452 L392 610 L312 610 L300 518 L288 610 L208 610 Z" fill="#44505E" opacity="0.78"/>
+  <line x1="58" y1="665" x2="542" y2="665" stroke="#D9BEC7" stroke-width="1.5"/>
+  <text x="300" y="708" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#965265">Áo Sơ Mi Lụa Cổ Nơ</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#6F635B">Xuân Hè 2026 · BỘ SƯU TẬP LOOKBOOK</text>
+</svg>

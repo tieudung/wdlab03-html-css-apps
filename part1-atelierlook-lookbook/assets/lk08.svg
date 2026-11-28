@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#EFEAF4"/>
+  <rect x="26" y="26" width="548" height="748" rx="18" fill="#FFFDF9" stroke="#CBBED6" stroke-width="2"/>
+  <circle cx="485" cy="145" r="88" fill="#EFEAF4" opacity="0.75"/>
+  <circle cx="120" cy="560" r="70" fill="#EFEAF4" opacity="0.6"/>
+  <text x="58" y="82" font-family="Georgia, serif" font-size="19" letter-spacing="3" fill="#4E3859">ATELIERLOOK · LK08</text>
+  <text x="542" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#7F6038">DẠ TIỆC</text>
+  <line x1="58" y1="102" x2="542" y2="102" stroke="#CBBED6" stroke-width="1.5"/>
+  <path d="M300 142 C300 124, 326 124, 318 142 C314 150, 300 156, 300 166 L218 192 L382 192 Z" fill="none" stroke="#4E3859" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242 205 L268 205 L300 258 L332 205 L358 205 L362 325 L442 622 L158 622 L238 325 Z" fill="#4E3859"/>
+  <path d="M242 205 L242 162 M358 205 L358 162" stroke="#4E3859" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="300" cy="325" rx="64" ry="10" fill="#CBBED6"/>
+  <path d="M275 335 Q250 475 210 622 M325 335 Q350 475 390 622" fill="none" stroke="#CBBED6" stroke-width="2.5" opacity="0.65"/>
+  <line x1="58" y1="665" x2="542" y2="665" stroke="#CBBED6" stroke-width="1.5"/>
+  <text x="300" y="708" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#4E3859">Đầm Dạ Tiệc Tím Trà Trầm</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#6F635B">Mùa Lễ Hội 2026 · BỘ SƯU TẬP LOOKBOOK</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F6EDE4"/>
+  <rect x="26" y="26" width="548" height="748" rx="18" fill="#FFFDF9" stroke="#E0C9B1" stroke-width="2"/>
+  <circle cx="485" cy="145" r="88" fill="#F6EDE4" opacity="0.75"/>
+  <circle cx="120" cy="560" r="70" fill="#F6EDE4" opacity="0.6"/>
+  <text x="58" y="82" font-family="Georgia, serif" font-size="19" letter-spacing="3" fill="#8C5A3C">ATELIERLOOK · LK05</text>
+  <text x="542" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#7F6038">THU ĐÔNG</text>
+  <line x1="58" y1="102" x2="542" y2="102" stroke="#E0C9B1" stroke-width="1.5"/>
+  <path d="M300 142 C300 124, 326 124, 318 142 C314 150, 300 156, 300 166 L218 192 L382 192 Z" fill="none" stroke="#8C5A3C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212 188 L148 275 L186 300 L218 250 L186 608 L414 608 L382 250 L414 300 L452 275 L388 188 L338 188 L300 264 L262 188 Z" fill="#8C5A3C"/>
+  <rect x="206" y="352" width="188" height="20" rx="4" fill="#E0C9B1"/>
+  <rect x="284" y="346" width="32" height="32" rx="4" fill="none" stroke="#8C5A3C" stroke-width="5"/>
+  <circle cx="272" cy="296" r="6" fill="#E0C9B1"/>
+  <circle cx="328" cy="296" r="6" fill="#E0C9B1"/>
+  <circle cx="272" cy="422" r="6" fill="#E0C9B1"/>
+  <circle cx="328" cy="422" r="6" fill="#E0C9B1"/>
+  <line x1="58" y1="665" x2="542" y2="665" stroke="#E0C9B1" stroke-width="1.5"/>
+  <text x="300" y="708" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#8C5A3C">Áo Măng Tô Nâu Camel</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#6F635B">Thu Đông 2026 · BỘ SƯU TẬP LOOKBOOK</text>
+</svg>

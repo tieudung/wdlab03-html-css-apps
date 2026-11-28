@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#ECE6DF"/>
+  <rect x="26" y="26" width="548" height="748" rx="18" fill="#FFFDF9" stroke="#BFA58E" stroke-width="2"/>
+  <circle cx="485" cy="145" r="88" fill="#ECE6DF" opacity="0.75"/>
+  <circle cx="120" cy="560" r="70" fill="#ECE6DF" opacity="0.6"/>
+  <text x="58" y="82" font-family="Georgia, serif" font-size="19" letter-spacing="3" fill="#242124">ATELIERLOOK · LK01</text>
+  <text x="542" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#7F6038">CÔNG SỞ</text>
+  <line x1="58" y1="102" x2="542" y2="102" stroke="#BFA58E" stroke-width="1.5"/>
+  <path d="M300 142 C300 124, 326 124, 318 142 C314 150, 300 156, 300 166 L218 192 L382 192 Z" fill="none" stroke="#242124" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 190 L145 275 L182 302 L212 252 L212 485 L292 485 L292 315 L308 315 L308 485 L388 485 L388 252 L418 302 L455 275 L390 190 L338 190 L300 295 L262 190 Z" fill="#242124"/>
+  <polyline points="262,190 238,268 300,312 362,268 338,190" fill="none" stroke="#BFA58E" stroke-width="5"/>
+  <circle cx="300" cy="355" r="7" fill="#BFA58E"/>
+  <circle cx="300" cy="402" r="7" fill="#BFA58E"/>
+  <path d="M230 495 L370 495 L385 610 L312 610 L300 540 L288 610 L215 610 Z" fill="#BFA58E" opacity="0.55"/>
+  <line x1="58" y1="665" x2="542" y2="665" stroke="#BFA58E" stroke-width="1.5"/>
+  <text x="300" y="708" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#242124">Blazer Công Sở Dáng Chuẩn</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#6F635B">Thu Đông 2026 · BỘ SƯU TẬP LOOKBOOK</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#EDF1E8"/>
+  <rect x="26" y="26" width="548" height="748" rx="18" fill="#FFFDF9" stroke="#C8B89E" stroke-width="2"/>
+  <circle cx="485" cy="145" r="88" fill="#EDF1E8" opacity="0.75"/>
+  <circle cx="120" cy="560" r="70" fill="#EDF1E8" opacity="0.6"/>
+  <text x="58" y="82" font-family="Georgia, serif" font-size="19" letter-spacing="3" fill="#4A593D">ATELIERLOOK · LK04</text>
+  <text x="542" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#7F6038">DẠO PHỐ</text>
+  <line x1="58" y1="102" x2="542" y2="102" stroke="#C8B89E" stroke-width="1.5"/>
+  <path d="M300 142 C300 124, 326 124, 318 142 C314 150, 300 156, 300 166 L218 192 L382 192 Z" fill="none" stroke="#4A593D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 195 L162 268 L196 292 L222 248 L236 335 L178 610 L422 610 L364 335 L378 248 L404 292 L438 268 L382 195 L338 195 L300 238 L262 195 Z" fill="#4A593D"/>
+  <line x1="300" y1="238" x2="300" y2="610" stroke="#C8B89E" stroke-width="3.5"/>
+  <rect x="234" y="325" width="132" height="18" rx="4" fill="#1F1A17"/>
+  <rect x="288" y="321" width="24" height="26" rx="3" fill="none" stroke="#C8B89E" stroke-width="4"/>
+  <circle cx="300" cy="274" r="5" fill="#FFFFFF"/>
+  <circle cx="300" cy="390" r="5" fill="#FFFFFF"/>
+  <circle cx="300" cy="450" r="5" fill="#FFFFFF"/>
+  <line x1="58" y1="665" x2="542" y2="665" stroke="#C8B89E" stroke-width="1.5"/>
+  <text x="300" y="708" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#4A593D">Đầm Sơ Mi Xanh Olive</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#6F635B">Xuân Hè 2026 · BỘ SƯU TẬP LOOKBOOK</text>
+</svg>

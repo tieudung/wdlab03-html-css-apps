@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F5E9EC"/>
+  <rect x="26" y="26" width="548" height="748" rx="18" fill="#FFFDF9" stroke="#D9B8A3" stroke-width="2"/>
+  <circle cx="485" cy="145" r="88" fill="#F5E9EC" opacity="0.75"/>
+  <circle cx="120" cy="560" r="70" fill="#F5E9EC" opacity="0.6"/>
+  <text x="58" y="82" font-family="Georgia, serif" font-size="19" letter-spacing="3" fill="#6E2B3B">ATELIERLOOK · LK03</text>
+  <text x="542" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#7F6038">DẠ TIỆC</text>
+  <line x1="58" y1="102" x2="542" y2="102" stroke="#D9B8A3" stroke-width="1.5"/>
+  <path d="M300 142 C300 124, 326 124, 318 142 C314 150, 300 156, 300 166 L218 192 L382 192 Z" fill="none" stroke="#6E2B3B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M225 195 L182 252 L212 274 L232 238 L244 330 L165 615 L435 615 L356 330 L368 238 L388 274 L418 252 L375 195 L342 195 L342 238 L258 238 L258 195 Z" fill="#6E2B3B"/>
+  <rect x="242" y="324" width="116" height="14" rx="4" fill="#D9B8A3"/>
+  <line x1="274" y1="338" x2="232" y2="615" stroke="#D9B8A3" stroke-width="2.5" opacity="0.7"/>
+  <line x1="326" y1="338" x2="368" y2="615" stroke="#D9B8A3" stroke-width="2.5" opacity="0.7"/>
+  <line x1="58" y1="665" x2="542" y2="665" stroke="#D9B8A3" stroke-width="1.5"/>
+  <text x="300" y="708" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#6E2B3B">Đầm Lụa Đỏ Rượu Midi</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2" fill="#6F635B">Mùa Lễ Hội 2026 · BỘ SƯU TẬP LOOKBOOK</text>
+</svg>
