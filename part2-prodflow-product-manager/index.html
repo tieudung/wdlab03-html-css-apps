@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProdFlow — Không gian quản lý Product Backlog, mức ưu tiên và lộ trình phát hành sản phẩm.">
+  <title>ProdFlow | Quản lý Product Backlog &amp; Roadmap</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#backlog">Bỏ qua đến danh sách Product Backlog</a>
+
+  <div class="workspace-shell">
+    <aside class="side-rail">
+      <a class="ws-brand" href="index.html">
+        <span class="ws-logo" aria-hidden="true">PF</span>
+        <span>
+          <strong>ProdFlow</strong>
+          <small>QUẢN LÝ SẢN PHẨM</small>
+        </span>
+      </a>
+
+      <p class="rail-heading">KHÔNG GIAN LÀM VIỆC</p>
+      <nav class="rail-nav" aria-label="Điều hướng chính">
+        <a class="rail-link is-current" href="#overview"><span>▣</span> Tổng quan Sprint</a>
+        <a class="rail-link" href="#backlog"><span>☰</span> Danh sách Backlog</a>
+        <a class="rail-link" href="#roadmap"><span>◫</span> Lộ trình phát hành</a>
+        <a class="rail-link" href="#new-feature"><span>＋</span> Biểu mẫu đề xuất</a>
+      </nav>
+
+      <p class="rail-heading">PHÂN BỔ TRẠNG THÁI</p>
+      <ul class="rail-summary">
+        <li><span class="dot d-discovery"></span> Nghiên cứu <b>03</b></li>
+        <li><span class="dot d-progress"></span> Đang làm <b>03</b></li>
+        <li><span class="dot d-review"></span> Kiểm thử <b>02</b></li>
+        <li><span class="dot d-released"></span> Đã phát hành <b>02</b></li>
+      </ul>
+
+      <div class="sprint-card">
+        <span class="sprint-tag">SPRINT 14 · Q4/2026</span>
+        <strong>Mục tiêu trọng tâm</strong>
+        <p>Hoàn tất luồng thanh toán 1 chạm và ổn định phễu chuyển đổi trước kỳ cao điểm cuối năm.</p>
+      </div>
+    </aside>
+
+    <div class="workspace-main">
+      <header class="ws-topbar">
+        <span class="ws-crumb">Không gian sản phẩm / <strong>Sprint 14 Backlog</strong></span>
+        <div class="topbar-right">
+          <a class="btn btn-primary btn-sm" href="#new-feature">＋ Biểu mẫu đề xuất</a>
+          <span class="user-avatar" title="Product Owner">PO</span>
+        </div>
+      </header>
+
+      <main class="ws-content">
+        <section class="sprint-dashboard" id="overview" aria-labelledby="overview-title">
+          <div class="sprint-head">
+            <div>
+              <span class="section-tag">SPRINT 14 · QUÝ 4/2026</span>
+              <h1 id="overview-title">Bảng điều khiển Product Backlog &amp; Lộ trình</h1>
+              <p>Theo dõi 10 hạng mục tính năng trọng tâm, mức ưu tiên P0–P2, Story Points và tiến độ phát hành theo từng phân hệ.</p>
+            </div>
+            <div class="overview-actions">
+              <a class="btn btn-primary" href="#backlog">Xem 10 Backlog Items</a>
+              <a class="btn btn-outline" href="#roadmap">Mở bảng Roadmap</a>
+            </div>
+          </div>
+
+          <div class="kpi-grid" aria-label="Chỉ số tổng quan Sprint">
+            <div class="kpi-card">
+              <span class="kpi-label">Tổng Backlog Items</span>
+              <strong class="kpi-value">10</strong>
+              <span class="kpi-sub">63 Story Points toàn danh sách</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Đang phát triển (Sprint 14)</span>
+              <strong class="kpi-value">03</strong>
+              <span class="kpi-sub">PF-101, PF-106, PF-108 (16 pts)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Đang kiểm thử (QA)</span>
+              <strong class="kpi-value">02</strong>
+              <span class="kpi-sub">PF-103, PF-107 (13 pts)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Đã phát hành</span>
+              <strong class="kpi-value">02</strong>
+              <span class="kpi-sub">PF-105, PF-109 (13 pts)</span>
+            </div>
+          </div>
+
+          <div class="epic-strip" aria-label="Phân bổ theo 4 phân hệ sản phẩm">
+            <div class="epic-pill">
+              <img src="assets/epic-core.svg" alt="Phân hệ Core UX" width="28" height="28">
+              <div><strong>Core UX</strong><span>3 hạng mục</span></div>
+            </div>
+            <div class="epic-pill">
+              <img src="assets/epic-checkout.svg" alt="Phân hệ Checkout" width="28" height="28">
+              <div><strong>Checkout</strong><span>2 hạng mục</span></div>
+            </div>
+            <div class="epic-pill">
+              <img src="assets/epic-data.svg" alt="Phân hệ Analytics" width="28" height="28">
+              <div><strong>Analytics</strong><span>3 hạng mục</span></div>
+            </div>
+            <div class="epic-pill">
+              <img src="assets/epic-growth.svg" alt="Phân hệ Growth" width="28" height="28">
+              <div><strong>Growth</strong><span>2 hạng mục</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="backlog-section" id="backlog" aria-labelledby="backlog-heading">
+          <div class="block-head">
+            <div>
+              <span class="section-tag">DANH SÁCH TÍNH NĂNG</span>
+              <h2 id="backlog-heading">Product Backlog (10 hạng mục)</h2>
+              <p>Lọc hạng mục theo trạng thái Sprint, mở nhanh tiêu chí nghiệm thu hoặc xem bảng đặc tả chi tiết.</p>
+            </div>
+          </div>
+
+          <div class="status-filter-wrap">
+            <input class="st-radio" type="radio" id="filter-all" name="backlog-status" checked>
+            <input class="st-radio" type="radio" id="filter-discovery" name="backlog-status">
+            <input class="st-radio" type="radio" id="filter-in-progress" name="backlog-status">
+            <input class="st-radio" type="radio" id="filter-in-review" name="backlog-status">
+            <input class="st-radio" type="radio" id="filter-released" name="backlog-status">
+
+            <div class="st-filter-bar" role="group" aria-label="Lọc Backlog theo trạng thái">
+              <label for="filter-all">Tất cả (10)</label>
+              <label for="filter-discovery">Nghiên cứu (3)</label>
+              <label for="filter-in-progress">Đang làm (3)</label>
+              <label for="filter-in-review">Kiểm thử (2)</label>
+              <label for="filter-released">Đã phát hành (2)</label>
+            </div>
+
+            <div class="issue-table">
+              <div class="issue-table-head" aria-hidden="true">
+                <span>Mã &amp; Phân hệ</span>
+                <span>Tính năng &amp; User Story</span>
+                <span>Trạng thái · Ưu tiên · Điểm</span>
+                <span>Phụ trách &amp; Đặc tả</span>
+              </div>
+          <article class="issue-row" data-status="in-progress">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-checkout.svg" alt="Biểu tượng phân hệ Checkout" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-101</span>
+                <span class="epic-label">Checkout</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Thanh toán 1 chạm qua ví điện tử</h3>
+              <p class="issue-story">Là người mua hàng trên di động, tôi muốn hoàn tất thanh toán trong 1 bước để giảm tỷ lệ bỏ giỏ hàng.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Hỗ trợ chọn ví mặc định ngay tại màn hình tóm tắt đơn.</li>
+                <li>Thời gian phản hồi xác nhận dưới 2 giây.</li>
+                <li>Tự động quay về giỏ hàng nếu người dùng hủy giao dịch.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-in-progress">Đang làm</span>
+              <span class="prio-badge prio-p0">P0 · Khẩn cấp</span>
+              <span class="meta-chip">8 pts</span>
+              <span class="meta-chip">Sprint 14 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Minh Anh (PO)</span>
+              <a class="detail-trigger" href="#item-pf101">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="discovery">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-core.svg" alt="Biểu tượng phân hệ Core UX" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-102</span>
+                <span class="epic-label">Core UX</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Gợi ý tìm kiếm thông minh theo lịch sử</h3>
+              <p class="issue-story">Là khách hàng quay lại ứng dụng, tôi muốn thấy từ khóa gần đây và nhóm sản phẩm phổ biến để tìm nhanh hơn.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Hiển thị tối đa 5 từ khóa gần nhất khi nhấn vào ô tìm kiếm.</li>
+                <li>Cho phép xóa từng từ khóa lịch sử.</li>
+                <li>Không làm chậm thời gian tải trang chủ.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-discovery">Nghiên cứu</span>
+              <span class="prio-badge prio-p1">P1 · Cao</span>
+              <span class="meta-chip">5 pts</span>
+              <span class="meta-chip">Sprint 15 · Q1/2027</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Tiểu Dung (PM)</span>
+              <a class="detail-trigger" href="#item-pf102">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="in-review">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-data.svg" alt="Biểu tượng phân hệ Analytics" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-103</span>
+                <span class="epic-label">Analytics</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Bảng điều khiển phễu chuyển đổi (Funnel)</h3>
+              <p class="issue-story">Là Product Manager, tôi muốn xem tỷ lệ rớt khách qua từng bước Xem → Giỏ → Đặt hàng để tối ưu điểm nghẽn.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Hiển thị đủ 4 bước phễu với phần trăm chuyển đổi.</li>
+                <li>Lọc được theo khoảng 7 ngày và 30 ngày.</li>
+                <li>Xuất báo cáo tóm tắt định dạng CSV.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-in-review">Kiểm thử</span>
+              <span class="prio-badge prio-p1">P1 · Cao</span>
+              <span class="meta-chip">8 pts</span>
+              <span class="meta-chip">Sprint 14 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Quang Huy (DA)</span>
+              <a class="detail-trigger" href="#item-pf103">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="discovery">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-growth.svg" alt="Biểu tượng phân hệ Growth" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-104</span>
+                <span class="epic-label">Growth</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Chương trình điểm thưởng hạng thành viên</h3>
+              <p class="issue-story">Là khách hàng thân thiết, tôi muốn tích điểm sau mỗi đơn hàng để đổi mã ưu đãi cho lần mua kế tiếp.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Phân 3 hạng Bạc, Vàng, Bạch Kim theo tổng chi tiêu năm.</li>
+                <li>Hiển thị thanh tiến độ nâng hạng trong hồ sơ.</li>
+                <li>Tự động cộng điểm khi đơn hàng hoàn tất 7 ngày.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-discovery">Nghiên cứu</span>
+              <span class="prio-badge prio-p2">P2 · Trung bình</span>
+              <span class="meta-chip">13 pts</span>
+              <span class="meta-chip">Q1/2027</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Lan Chi (Growth)</span>
+              <a class="detail-trigger" href="#item-pf104">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="released">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-core.svg" alt="Biểu tượng phân hệ Core UX" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-105</span>
+                <span class="epic-label">Core UX</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Chuẩn hóa luồng Onboarding người dùng mới</h3>
+              <p class="issue-story">Là người dùng lần đầu mở ứng dụng, tôi muốn hoàn thành thiết lập sở thích trong 3 bước gọn gàng.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Rút gọn màn hình giới thiệu từ 6 bước xuống 3 bước.</li>
+                <li>Có nút Bỏ qua rõ ràng ở mọi màn hình.</li>
+                <li>Ghi nhận nhóm danh mục quan tâm ngay khi xong.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-released">Đã phát hành</span>
+              <span class="prio-badge prio-p0">P0 · Khẩn cấp</span>
+              <span class="meta-chip">5 pts</span>
+              <span class="meta-chip">Sprint 13 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Tiểu Dung (PM)</span>
+              <a class="detail-trigger" href="#item-pf105">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="in-progress">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-checkout.svg" alt="Biểu tượng phân hệ Checkout" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-106</span>
+                <span class="epic-label">Checkout</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Cảnh báo tồn kho thấp theo thời gian thực</h3>
+              <p class="issue-story">Là vận hành viên, tôi muốn nhận cảnh báo khi SKU còn dưới 10 sản phẩm để chủ động nhập hàng.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Gắn nhãn cam khi tồn kho dưới ngưỡng cảnh báo.</li>
+                <li>Tổng hợp danh sách SKU cần nhập theo phân nhóm.</li>
+                <li>Ngăn khách đặt vượt quá số lượng khả dụng.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-in-progress">Đang làm</span>
+              <span class="prio-badge prio-p1">P1 · Cao</span>
+              <span class="meta-chip">5 pts</span>
+              <span class="meta-chip">Sprint 14 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Hoàng Nam (PO)</span>
+              <a class="detail-trigger" href="#item-pf106">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="in-review">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-data.svg" alt="Biểu tượng phân hệ Analytics" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-107</span>
+                <span class="epic-label">Analytics</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">So sánh nhanh 2 phiên bản giao diện (A/B)</h3>
+              <p class="issue-story">Là nhóm Product, chúng tôi muốn theo dõi tỷ lệ nhấp của 2 phương án nút kêu gọi hành động để quyết định theo dữ liệu.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Hiển thị tỷ lệ nhấp và cỡ mẫu của nhóm A và nhóm B.</li>
+                <li>Ghi chú trạng thái đủ ý nghĩa thống kê.</li>
+                <li>Lưu lại kết luận sau khi kết thúc thử nghiệm.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-in-review">Kiểm thử</span>
+              <span class="prio-badge prio-p2">P2 · Trung bình</span>
+              <span class="meta-chip">5 pts</span>
+              <span class="meta-chip">Sprint 14 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Quang Huy (DA)</span>
+              <a class="detail-trigger" href="#item-pf107">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="in-progress">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-growth.svg" alt="Biểu tượng phân hệ Growth" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-108</span>
+                <span class="epic-label">Growth</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Thông báo nhắc giỏ hàng chưa thanh toán</h3>
+              <p class="issue-story">Là khách hàng bận rộn, tôi muốn nhận nhắc nhở nhẹ sau 24 giờ nếu quên hoàn tất sản phẩm trong giỏ.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Chỉ gửi tối đa 1 thông báo cho mỗi giỏ hàng bỏ quên.</li>
+                <li>Cung cấp tùy chọn tắt thông báo trong cài đặt.</li>
+                <li>Dẫn thẳng về đúng màn hình giỏ hàng khi nhấn vào.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-in-progress">Đang làm</span>
+              <span class="prio-badge prio-p1">P1 · Cao</span>
+              <span class="meta-chip">3 pts</span>
+              <span class="meta-chip">Sprint 14 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Lan Chi (Growth)</span>
+              <a class="detail-trigger" href="#item-pf108">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="released">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-core.svg" alt="Biểu tượng phân hệ Core UX" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-109</span>
+                <span class="epic-label">Core UX</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Tối ưu tốc độ hiển thị danh sách trên mobile</h3>
+              <p class="issue-story">Là người dùng mạng 4G, tôi muốn danh sách sản phẩm tải mượt và không bị nhảy bố cục khi cuộn.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Áp dụng tải chậm cho ảnh nằm ngoài khung nhìn đầu.</li>
+                <li>Cố định tỷ lệ khung hình ảnh để tránh lệch bố cục.</li>
+                <li>Đảm bảo không xuất hiện thanh cuộn ngang ở màn hình 390px.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-released">Đã phát hành</span>
+              <span class="prio-badge prio-p0">P0 · Khẩn cấp</span>
+              <span class="meta-chip">8 pts</span>
+              <span class="meta-chip">Sprint 13 · Q4/2026</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Minh Anh (PO)</span>
+              <a class="detail-trigger" href="#item-pf109">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+          <article class="issue-row" data-status="discovery">
+            <div class="issue-col-id">
+              <img class="epic-thumb" src="assets/epic-data.svg" alt="Biểu tượng phân hệ Analytics" width="36" height="36">
+              <div>
+                <span class="sku-code">PF-110</span>
+                <span class="epic-label">Analytics</span>
+              </div>
+            </div>
+
+            <div class="issue-col-main">
+              <h3 class="issue-title">Trung tâm phản hồi và chấm điểm hài lòng CSAT</h3>
+              <p class="issue-story">Là khách hàng sau khi nhận hàng, tôi muốn đánh giá nhanh mức độ hài lòng để đội sản phẩm cải thiện dịch vụ.</p>
+              <details class="quick-ac">
+                <summary>Tiêu chí nghiệm thu (3 mục)</summary>
+                <ul>
+                <li>Hiển thị thang chấm 1 đến 5 sao kèm ô góp ý ngắn.</li>
+                <li>Phân loại phản hồi theo nhóm Giao hàng, Giao diện và Sản phẩm.</li>
+                <li>Tổng hợp điểm CSAT trung bình theo tháng.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="issue-col-meta">
+              <span class="status-pill st-discovery">Nghiên cứu</span>
+              <span class="prio-badge prio-p2">P2 · Trung bình</span>
+              <span class="meta-chip">3 pts</span>
+              <span class="meta-chip">Q1/2027</span>
+            </div>
+
+            <div class="issue-col-action">
+              <span class="owner-text">Tiểu Dung (PM)</span>
+              <a class="detail-trigger" href="#item-pf110">Chi tiết Spec ↗</a>
+            </div>
+          </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="roadmap-section" id="roadmap" aria-labelledby="roadmap-heading">
+          <div class="block-head">
+            <div>
+              <span class="section-tag">LỘ TRÌNH PHÁT HÀNH</span>
+              <h2 id="roadmap-heading">Lộ trình phát hành (Now · Next · Shipped)</h2>
+              <p>Phân bổ 10 hạng mục Backlog theo mốc ưu tiên triển khai. Nhấn vào từng mục để mở ngăn kéo chi tiết.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-columns">
+            <div class="roadmap-col col-now">
+              <div class="col-head">
+                <h3>Now · Sprint 14</h3>
+                <span>5 hạng mục</span>
+              </div>
+              <ul class="roadmap-list">
+                <li><a href="#item-pf101"><strong>PF-101</strong> Thanh toán 1 chạm qua ví điện tử</a><small>P0 · Checkout · Đang làm (Sprint 14 · Q4/2026)</small></li>
+                <li><a href="#item-pf103"><strong>PF-103</strong> Bảng điều khiển phễu chuyển đổi (Funnel)</a><small>P1 · Analytics · Kiểm thử (Sprint 14 · Q4/2026)</small></li>
+                <li><a href="#item-pf106"><strong>PF-106</strong> Cảnh báo tồn kho thấp theo thời gian thực</a><small>P1 · Checkout · Đang làm (Sprint 14 · Q4/2026)</small></li>
+                <li><a href="#item-pf107"><strong>PF-107</strong> So sánh nhanh 2 phiên bản giao diện (A/B)</a><small>P2 · Analytics · Kiểm thử (Sprint 14 · Q4/2026)</small></li>
+                <li><a href="#item-pf108"><strong>PF-108</strong> Thông báo nhắc giỏ hàng chưa thanh toán</a><small>P1 · Growth · Đang làm (Sprint 14 · Q4/2026)</small></li>
+              </ul>
+            </div>
+
+            <div class="roadmap-col col-next">
+              <div class="col-head">
+                <h3>Next · Sprint 15 – Q1/2027</h3>
+                <span>3 hạng mục</span>
+              </div>
+              <ul class="roadmap-list">
+                <li><a href="#item-pf102"><strong>PF-102</strong> Gợi ý tìm kiếm thông minh theo lịch sử</a><small>P1 · Core UX · Nghiên cứu (Sprint 15 · Q1/2027)</small></li>
+                <li><a href="#item-pf104"><strong>PF-104</strong> Chương trình điểm thưởng hạng thành viên</a><small>P2 · Growth · Nghiên cứu (Q1/2027)</small></li>
+                <li><a href="#item-pf110"><strong>PF-110</strong> Trung tâm phản hồi và chấm điểm hài lòng CSAT</a><small>P2 · Analytics · Nghiên cứu (Q1/2027)</small></li>
+              </ul>
+            </div>
+
+            <div class="roadmap-col col-done">
+              <div class="col-head">
+                <h3>Shipped · Đã phát hành</h3>
+                <span>2 hạng mục</span>
+              </div>
+              <ul class="roadmap-list">
+                <li><a href="#item-pf105"><strong>PF-105</strong> Chuẩn hóa luồng Onboarding người dùng mới</a><small>P0 · Core UX · Đã phát hành (Sprint 13 · Q4/2026)</small></li>
+                <li><a href="#item-pf109"><strong>PF-109</strong> Tối ưu tốc độ hiển thị danh sách trên mobile</a><small>P0 · Core UX · Đã phát hành (Sprint 13 · Q4/2026)</small></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="request-section" id="new-feature" aria-labelledby="request-heading">
+          <div class="block-head">
+            <div>
+              <span class="section-tag">BIỂU MẪU TIẾP NHẬN</span>
+              <h2 id="request-heading">Biểu mẫu đề xuất tính năng</h2>
+              <p>Điền thông tin yêu cầu tính năng mẫu. Biểu mẫu tĩnh gửi dữ liệu qua phương thức GET và chưa lưu vào danh sách.</p>
+            </div>
+          </div>
+
+          <div class="request-layout">
+            <form class="intake-form" action="form-result.html" method="get">
+              <div class="f-row">
+                <div class="f-field">
+                  <label for="feat-title">Tên tính năng đề xuất <span class="req">*</span></label>
+                  <input type="text" id="feat-title" name="featureTitle" placeholder="Ví dụ: Bộ lọc đánh giá có hình ảnh" minlength="4" maxlength="90" required>
+                </div>
+                <div class="f-field">
+                  <label for="feat-epic">Phân hệ sản phẩm <span class="req">*</span></label>
+                  <select id="feat-epic" name="epic" required>
+                    <option value="" disabled selected>-- Chọn phân hệ --</option>
+                    <option value="core-ux">Core UX</option>
+                    <option value="checkout">Checkout</option>
+                    <option value="analytics">Analytics</option>
+                    <option value="growth">Growth</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="f-row">
+                <div class="f-field">
+                  <label for="feat-points">Ước lượng Story Points (1–21) <span class="req">*</span></label>
+                  <input type="number" id="feat-points" name="storyPoints" min="1" max="21" step="1" value="5" required>
+                </div>
+                <div class="f-field">
+                  <label for="feat-date">Ngày phát hành dự kiến</label>
+                  <input type="date" id="feat-date" name="targetDate">
+                </div>
+              </div>
+
+              <fieldset class="f-group-inline">
+                <legend>Mức độ ưu tiên <span class="req">*</span></legend>
+                <label><input type="radio" name="priority" value="P0" required> P0 – Khẩn cấp</label>
+                <label><input type="radio" name="priority" value="P1" checked> P1 – Cao</label>
+                <label><input type="radio" name="priority" value="P2"> P2 – Trung bình</label>
+              </fieldset>
+
+              <fieldset class="f-group-inline">
+                <legend>Mục tiêu tác động (có thể chọn nhiều)</legend>
+                <label><input type="checkbox" name="impact" value="conversion"> Tăng tỷ lệ chuyển đổi</label>
+                <label><input type="checkbox" name="impact" value="retention"> Giữ chân người dùng</label>
+                <label><input type="checkbox" name="impact" value="efficiency"> Giảm lỗi vận hành</label>
+              </fieldset>
+
+              <div class="f-field">
+                <label for="feat-story">Mô tả User Story &amp; Tiêu chí nghiệm thu <span class="req">*</span></label>
+                <textarea id="feat-story" name="userStory" rows="4" maxlength="500" placeholder="Là [vai trò người dùng], tôi muốn [chức năng] để [giá trị mang lại]..." required></textarea>
+              </div>
+
+              <div class="f-actions">
+                <button type="reset" class="btn btn-outline">Nhập lại</button>
+                <button type="submit" class="btn btn-primary">Gửi biểu mẫu đề xuất ↗</button>
+              </div>
+            </form>
+
+            <aside class="intake-note">
+              <h3>Nguyên tắc viết Backlog</h3>
+              <ol>
+                <li><strong>Rõ giá trị người dùng:</strong> Trình bày theo cấu trúc User Story để cả nhóm hiểu mục tiêu tính năng.</li>
+                <li><strong>Đo lường được:</strong> Gắn kèm Story Points và chỉ số KPI định lượng cụ thể để dễ sắp xếp ưu tiên.</li>
+                <li><strong>Giới hạn biểu mẫu tĩnh:</strong> Khi nhấn gửi, trang chuyển sang màn hình xác nhận và chưa ghi thêm bản ghi mới vào Backlog.</li>
+              </ol>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="ws-footer">
+        <span><strong>ProdFlow</strong> · Không gian quản lý Product Backlog &amp; Roadmap</span>
+        <span>Giao diện quản lý sản phẩm ngoại tuyến</span>
+      </footer>
+    </div>
+  </div>
+
+  <section class="drawer-modal" id="item-pf101" aria-label="Chi tiết tính năng PF-101">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-101</span>
+          <span class="status-pill st-in-progress">Đang làm</span>
+          <span class="prio-badge prio-p0">P0 · Khẩn cấp</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Thanh toán 1 chạm qua ví điện tử</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-checkout.svg" alt="Phân hệ Checkout" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Checkout</strong>
+          <span>Sprint 14 · Q4/2026 · Ước lượng: 8 pts · Phụ trách: Minh Anh (PO)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là người mua hàng trên di động, tôi muốn hoàn tất thanh toán trong 1 bước để giảm tỷ lệ bỏ giỏ hàng.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Hỗ trợ chọn ví mặc định ngay tại màn hình tóm tắt đơn.</li>
+          <li>Thời gian phản hồi xác nhận dưới 2 giây.</li>
+          <li>Tự động quay về giỏ hàng nếu người dùng hủy giao dịch.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Giảm 15% tỷ lệ thoát ở bước thanh toán.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf102" aria-label="Chi tiết tính năng PF-102">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-102</span>
+          <span class="status-pill st-discovery">Nghiên cứu</span>
+          <span class="prio-badge prio-p1">P1 · Cao</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Gợi ý tìm kiếm thông minh theo lịch sử</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-core.svg" alt="Phân hệ Core UX" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Core UX</strong>
+          <span>Sprint 15 · Q1/2027 · Ước lượng: 5 pts · Phụ trách: Tiểu Dung (PM)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là khách hàng quay lại ứng dụng, tôi muốn thấy từ khóa gần đây và nhóm sản phẩm phổ biến để tìm nhanh hơn.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Hiển thị tối đa 5 từ khóa gần nhất khi nhấn vào ô tìm kiếm.</li>
+          <li>Cho phép xóa từng từ khóa lịch sử.</li>
+          <li>Không làm chậm thời gian tải trang chủ.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Tăng 12% tỷ lệ chuyển đổi từ thanh tìm kiếm.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf103" aria-label="Chi tiết tính năng PF-103">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-103</span>
+          <span class="status-pill st-in-review">Kiểm thử</span>
+          <span class="prio-badge prio-p1">P1 · Cao</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Bảng điều khiển phễu chuyển đổi (Funnel)</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-data.svg" alt="Phân hệ Analytics" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Analytics</strong>
+          <span>Sprint 14 · Q4/2026 · Ước lượng: 8 pts · Phụ trách: Quang Huy (DA)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là Product Manager, tôi muốn xem tỷ lệ rớt khách qua từng bước Xem → Giỏ → Đặt hàng để tối ưu điểm nghẽn.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Hiển thị đủ 4 bước phễu với phần trăm chuyển đổi.</li>
+          <li>Lọc được theo khoảng 7 ngày và 30 ngày.</li>
+          <li>Xuất báo cáo tóm tắt định dạng CSV.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Rút ngắn 50% thời gian tổng hợp báo cáo tuần.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf104" aria-label="Chi tiết tính năng PF-104">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-104</span>
+          <span class="status-pill st-discovery">Nghiên cứu</span>
+          <span class="prio-badge prio-p2">P2 · Trung bình</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Chương trình điểm thưởng hạng thành viên</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-growth.svg" alt="Phân hệ Growth" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Growth</strong>
+          <span>Q1/2027 · Ước lượng: 13 pts · Phụ trách: Lan Chi (Growth)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là khách hàng thân thiết, tôi muốn tích điểm sau mỗi đơn hàng để đổi mã ưu đãi cho lần mua kế tiếp.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Phân 3 hạng Bạc, Vàng, Bạch Kim theo tổng chi tiêu năm.</li>
+          <li>Hiển thị thanh tiến độ nâng hạng trong hồ sơ.</li>
+          <li>Tự động cộng điểm khi đơn hàng hoàn tất 7 ngày.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Tăng 18% tỷ lệ mua lại sau 60 ngày.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf105" aria-label="Chi tiết tính năng PF-105">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-105</span>
+          <span class="status-pill st-released">Đã phát hành</span>
+          <span class="prio-badge prio-p0">P0 · Khẩn cấp</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Chuẩn hóa luồng Onboarding người dùng mới</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-core.svg" alt="Phân hệ Core UX" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Core UX</strong>
+          <span>Sprint 13 · Q4/2026 · Ước lượng: 5 pts · Phụ trách: Tiểu Dung (PM)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là người dùng lần đầu mở ứng dụng, tôi muốn hoàn thành thiết lập sở thích trong 3 bước gọn gàng.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Rút gọn màn hình giới thiệu từ 6 bước xuống 3 bước.</li>
+          <li>Có nút Bỏ qua rõ ràng ở mọi màn hình.</li>
+          <li>Ghi nhận nhóm danh mục quan tâm ngay khi xong.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Tăng 22% tỷ lệ hoàn tất đăng ký tài khoản mới.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf106" aria-label="Chi tiết tính năng PF-106">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-106</span>
+          <span class="status-pill st-in-progress">Đang làm</span>
+          <span class="prio-badge prio-p1">P1 · Cao</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Cảnh báo tồn kho thấp theo thời gian thực</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-checkout.svg" alt="Phân hệ Checkout" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Checkout</strong>
+          <span>Sprint 14 · Q4/2026 · Ước lượng: 5 pts · Phụ trách: Hoàng Nam (PO)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là vận hành viên, tôi muốn nhận cảnh báo khi SKU còn dưới 10 sản phẩm để chủ động nhập hàng.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Gắn nhãn cam khi tồn kho dưới ngưỡng cảnh báo.</li>
+          <li>Tổng hợp danh sách SKU cần nhập theo phân nhóm.</li>
+          <li>Ngăn khách đặt vượt quá số lượng khả dụng.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Giảm 40% số đơn bị hủy do hết hàng đột xuất.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf107" aria-label="Chi tiết tính năng PF-107">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-107</span>
+          <span class="status-pill st-in-review">Kiểm thử</span>
+          <span class="prio-badge prio-p2">P2 · Trung bình</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>So sánh nhanh 2 phiên bản giao diện (A/B)</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-data.svg" alt="Phân hệ Analytics" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Analytics</strong>
+          <span>Sprint 14 · Q4/2026 · Ước lượng: 5 pts · Phụ trách: Quang Huy (DA)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là nhóm Product, chúng tôi muốn theo dõi tỷ lệ nhấp của 2 phương án nút kêu gọi hành động để quyết định theo dữ liệu.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Hiển thị tỷ lệ nhấp và cỡ mẫu của nhóm A và nhóm B.</li>
+          <li>Ghi chú trạng thái đủ ý nghĩa thống kê.</li>
+          <li>Lưu lại kết luận sau khi kết thúc thử nghiệm.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Rút ngắn 30% thời gian chốt kết quả thử nghiệm A/B.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf108" aria-label="Chi tiết tính năng PF-108">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-108</span>
+          <span class="status-pill st-in-progress">Đang làm</span>
+          <span class="prio-badge prio-p1">P1 · Cao</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Thông báo nhắc giỏ hàng chưa thanh toán</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-growth.svg" alt="Phân hệ Growth" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Growth</strong>
+          <span>Sprint 14 · Q4/2026 · Ước lượng: 3 pts · Phụ trách: Lan Chi (Growth)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là khách hàng bận rộn, tôi muốn nhận nhắc nhở nhẹ sau 24 giờ nếu quên hoàn tất sản phẩm trong giỏ.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Chỉ gửi tối đa 1 thông báo cho mỗi giỏ hàng bỏ quên.</li>
+          <li>Cung cấp tùy chọn tắt thông báo trong cài đặt.</li>
+          <li>Dẫn thẳng về đúng màn hình giỏ hàng khi nhấn vào.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Khôi phục 8–10% doanh thu từ giỏ hàng bị bỏ quên.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf109" aria-label="Chi tiết tính năng PF-109">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-109</span>
+          <span class="status-pill st-released">Đã phát hành</span>
+          <span class="prio-badge prio-p0">P0 · Khẩn cấp</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Tối ưu tốc độ hiển thị danh sách trên mobile</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-core.svg" alt="Phân hệ Core UX" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Core UX</strong>
+          <span>Sprint 13 · Q4/2026 · Ước lượng: 8 pts · Phụ trách: Minh Anh (PO)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là người dùng mạng 4G, tôi muốn danh sách sản phẩm tải mượt và không bị nhảy bố cục khi cuộn.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Áp dụng tải chậm cho ảnh nằm ngoài khung nhìn đầu.</li>
+          <li>Cố định tỷ lệ khung hình ảnh để tránh lệch bố cục.</li>
+          <li>Đảm bảo không xuất hiện thanh cuộn ngang ở màn hình 390px.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Giảm thời gian tải trang trung bình xuống dưới 1,8 giây.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+  <section class="drawer-modal" id="item-pf110" aria-label="Chi tiết tính năng PF-110">
+    <a class="drawer-backdrop" href="#close-spec" aria-label="Đóng cửa sổ chi tiết"></a>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="sku-code">PF-110</span>
+          <span class="status-pill st-discovery">Nghiên cứu</span>
+          <span class="prio-badge prio-p2">P2 · Trung bình</span>
+        </div>
+        <a class="drawer-close" href="#close-spec" aria-label="Đóng">×</a>
+      </div>
+      <h2>Trung tâm phản hồi và chấm điểm hài lòng CSAT</h2>
+      <div class="drawer-epic-banner">
+        <img src="assets/epic-data.svg" alt="Phân hệ Analytics" width="44" height="44">
+        <div>
+          <strong>Phân hệ: Analytics</strong>
+          <span>Q1/2027 · Ước lượng: 3 pts · Phụ trách: Tiểu Dung (PM)</span>
+        </div>
+      </div>
+      <div class="drawer-block">
+        <h3>User Story</h3>
+        <p>Là khách hàng sau khi nhận hàng, tôi muốn đánh giá nhanh mức độ hài lòng để đội sản phẩm cải thiện dịch vụ.</p>
+      </div>
+      <div class="drawer-block">
+        <h3>Tiêu chí nghiệm thu (Acceptance Criteria)</h3>
+        <ul>
+          <li>Hiển thị thang chấm 1 đến 5 sao kèm ô góp ý ngắn.</li>
+          <li>Phân loại phản hồi theo nhóm Giao hàng, Giao diện và Sản phẩm.</li>
+          <li>Tổng hợp điểm CSAT trung bình theo tháng.</li>
+        </ul>
+      </div>
+      <div class="drawer-block kpi-highlight">
+        <h3>KPI tác động dự kiến</h3>
+        <p>Thu thập tối thiểu 500 phản hồi chất lượng mỗi quý.</p>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="#new-feature">＋ Mở biểu mẫu đề xuất</a>
+        <a class="btn btn-outline" href="#close-spec">Đóng lại</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
